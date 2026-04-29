@@ -1,0 +1,5 @@
+# Bloquear execução de scripts PHP na pasta uploads
+<FilesMatch "\.(php|php3|php4|php5|phtml)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>

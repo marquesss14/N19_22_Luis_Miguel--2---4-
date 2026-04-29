@@ -1,0 +1,12 @@
+{
+    "name": "teamvision/app",
+    "description": "TeamVision - Gestão de Equipa de Futebol - Módulo 6",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "TeamVision\\": "src/"
+        }
+    }
+}
